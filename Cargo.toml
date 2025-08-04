@@ -1,0 +1,15 @@
+[package]
+name = "rust-socket"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+tokio = { version = "1", features = ["full"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+axum = { version = "0.7", features = ["ws"] }
+tokio-tungstenite = "0.21"
+tower-http = { version = "0.5.0", features = ["cors"] }
+futures-util = "0.3" # Diperlukan untuk stream handling
+dashmap = "5.5"
+uuid = { version = "1", features = ["v4"] }
